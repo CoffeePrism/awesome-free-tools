@@ -95,6 +95,7 @@ All tools listed here are **100% free**, run **in your browser**, and require **
 - [Meta Tag Generator](https://findpicked.com/webtools/meta-tag-generator/) - Generate SEO meta tags
 - [Robots.txt Generator](https://findpicked.com/webtools/robots-txt-generator/) - Control crawler access
 - [Word Counter](https://findpicked.com/webtools/word-counter/) - Text statistics for content writers
+- [Text Tool Shed](https://texttoolshed.com/) - Check text length and readability for content drafts, with local processing and no account.
 
 ## Product Research
 - [Best Robot Vacuums 2026](https://findpicked.com/picks/best-robot-vacuums/) - Top 5 compared
