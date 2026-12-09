@@ -77,6 +77,7 @@ All tools listed here are **100% free**, run **in your browser**, and require **
 - [Meta Tag Generator](https://findpicked.com/webtools/meta-tag-generator/) - SEO, OG, Twitter Cards
 - [Robots.txt Generator](https://findpicked.com/webtools/robots-txt-generator/) - Build robots.txt
 - [.htaccess Generator](https://findpicked.com/webtools/htaccess-generator/) - Apache redirect rules
+- [Photo Tool Shed Color Palette Generator](https://phototoolshed.com/color-palette-generator/) - Extract a set of colors from a reference image in the browser.
 
 ### System & Math
 - [Regex Tester](https://findpicked.com/webtools/regex-tester/) - Test regex with highlights
