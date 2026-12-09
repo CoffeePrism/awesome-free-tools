@@ -90,6 +90,7 @@ All tools listed here are **100% free**, run **in your browser**, and require **
 - [HTTP Status Codes](https://findpicked.com/webtools/http-status-codes/) - Complete reference
 - [Screen Resolution](https://findpicked.com/webtools/screen-resolution/) - Display & browser info
 - [Emoji Picker](https://findpicked.com/webtools/emoji-picker/) - Search & copy emojis
+- [Device Tool Shed Dead Pixel Test](https://devicetoolshed.com/dead-pixel-test/) - Display solid colors to check a screen for dead or stuck pixels.
 
 ## SEO & Marketing Tools
 - [Meta Tag Generator](https://findpicked.com/webtools/meta-tag-generator/) - Generate SEO meta tags
