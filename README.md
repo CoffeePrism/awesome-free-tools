@@ -70,6 +70,7 @@ All tools listed here are **100% free**, run **in your browser**, and require **
 - [Lorem Ipsum](https://findpicked.com/webtools/lorem-ipsum/) - Placeholder text
 - [QR Code Generator](https://findpicked.com/webtools/qr-generator/) - Generate QR codes
 - [Favicon Generator](https://findpicked.com/webtools/favicon-generator/) - Text/emoji to favicon
+- [QR Code Shed](https://qrcodeshed.com/bulk-qr-code-generator/) - Export QR codes from a spreadsheet as a ZIP of named SVG or PNG files.
 
 ### Web Development
 - [Color Converter](https://findpicked.com/webtools/color-converter/) - HEX, RGB, HSL
