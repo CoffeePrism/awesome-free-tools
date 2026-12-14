@@ -92,6 +92,7 @@ All tools listed here are **100% free**, run **in your browser**, and require **
 - [Emoji Picker](https://findpicked.com/webtools/emoji-picker/) - Search & copy emojis
 
 ## SEO & Marketing Tools
+- [Best IG Captions Hashtag Generator](https://bestigcaptions.com/instagram-hashtag-generator/) - Generate Instagram hashtags by topic
 - [Meta Tag Generator](https://findpicked.com/webtools/meta-tag-generator/) - Generate SEO meta tags
 - [Robots.txt Generator](https://findpicked.com/webtools/robots-txt-generator/) - Control crawler access
 - [Word Counter](https://findpicked.com/webtools/word-counter/) - Text statistics for content writers
