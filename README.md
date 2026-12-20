@@ -9,8 +9,8 @@ All tools listed here are **100% free**, run **in your browser**, and require **
 ## Contents
 
 - [AI Tools](#ai-tools)
-- [Developer Tools](#developer-tools)
 - [Image Tools](#image-tools)
+- [Developer Tools](#developer-tools)
 - [SEO & Marketing Tools](#seo--marketing-tools)
 - [Product Research](#product-research)
 - [Directories](#directories)
