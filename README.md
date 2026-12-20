@@ -9,6 +9,7 @@ All tools listed here are **100% free**, run **in your browser**, and require **
 ## Contents
 
 - [AI Tools](#ai-tools)
+- [Image Tools](#image-tools)
 - [Developer Tools](#developer-tools)
 - [SEO & Marketing Tools](#seo--marketing-tools)
 - [Product Research](#product-research)
@@ -45,6 +46,10 @@ All tools listed here are **100% free**, run **in your browser**, and require **
 - [AI ELI5 Explainer](https://findpicked.com/tools/ai-eli5/) - Explain anything at 5 difficulty levels.
 - [Pet Name Generator](https://findpicked.com/tools/pet-name-generator/) - AI-powered pet name ideas.
 - [AI Product Finder](https://findpicked.com/tools/product-finder/) - Personalized product recommendations.
+
+## Image Tools
+
+- [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and upscale sprites in the browser.
 
 ## Developer Tools
 
