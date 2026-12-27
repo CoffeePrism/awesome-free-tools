@@ -95,6 +95,7 @@ All tools listed here are **100% free**, run **in your browser**, and require **
 - [Meta Tag Generator](https://findpicked.com/webtools/meta-tag-generator/) - Generate SEO meta tags
 - [Robots.txt Generator](https://findpicked.com/webtools/robots-txt-generator/) - Control crawler access
 - [Word Counter](https://findpicked.com/webtools/word-counter/) - Text statistics for content writers
+- [Sofia Instagram Character Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) - Check a caption against Instagram’s character limit as you type.
 
 ## Product Research
 - [Best Robot Vacuums 2026](https://findpicked.com/picks/best-robot-vacuums/) - Top 5 compared
